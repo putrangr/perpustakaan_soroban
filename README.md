@@ -123,3 +123,5 @@ Deploy the smart contract to the Stellar Soroban network and use the following f
 ---
 
 **Stellar Library DApp** - Decentralizing Knowledge Access on the Blockchain
+
+id smart contract CBX7A3Y2HXV267WYKGRCVTDLKQXGEBL6OLDTU3FNMCXLCDX2BYMKYVLS
